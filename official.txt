@@ -64,6 +64,7 @@ discourse/discourse-onboarding-banner
 discourse/discourse-open-graph
 discourse/discourse-page-visits
 discourse/discourse-password-expiry
+discourse/discourse-personalized-feed
 discourse/discourse-perspective-api
 discourse/discourse-pirate-speak
 discourse/discourse-plugin-skeleton
@@ -104,6 +105,7 @@ discourse/discourse-yearly-review
 discourse/discourse-zoom
 discourse/docker_manager
 discourse/folksy-store-name
+discourse/migrations-tooling
 discourse/resenha
 discourse/twitter-profile-link
 discourse/twitter-topic-group-button
