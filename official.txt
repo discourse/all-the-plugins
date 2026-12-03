@@ -55,6 +55,7 @@ discourse/discourse-jwt
 discourse/discourse-local-site-contacts
 discourse/discourse-logster-transporter
 discourse/discourse-marketo
+discourse/discourse-merge
 discourse/discourse-meteor
 discourse/discourse-needs-love
 discourse/discourse-newsletter-integration
